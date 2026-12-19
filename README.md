@@ -2,7 +2,7 @@
 
 `index.ts` 导出 `official` 和 `mapSource`，标识 `ww:official-maps`，依赖原版内容。`maps/index.json` 列出 154 张标准官方遭遇战地图，保留原始哈希、玩法、人数、气候和来源版本。`sourcePack` 表示当前供应库，`mapMod` 表示原始版本。经典图属于原版及扩展库。无自制图、生成变体或战役数据。
 
-启用本包后由 `@ra2remake/game/node.js` 枚举和验证压缩正文。停用只隐藏本库地图。`maps/<hash>.json.gz` 是独立复制的私有数据，`assets/official-maps/maps` 提供同名场景。用父级 `npm run test:maps` 检查。
+启用本包后由 `@ra2remake/game/node.js` 枚举和验证压缩正文。停用只隐藏本库地图。私有 `assets/official-maps/logic` 提供地图正文，`assets/official-maps/maps` 提供同名场景。用父级 `npm run test:maps` 检查。
 
 ## 构建与迁移
 
